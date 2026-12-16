@@ -2,6 +2,10 @@
 
 I wanted to wear a little Linux penguin on my head at FOSDEM. Somewhere along the way I started needle-felting them by hand, and now the hardest part is deciding whether each one needs feet.
 
+## Felt along with me 🎥
+
+Prefer to follow along? Join me on [Twitch at lemonSaltStudio](https://www.twitch.tv/lemonsaltstudio) for a step-by-step needle-felting tutorial and make your own little Tux!
+
 ## Make your own
 
 Grab a white felt ball for each penguin, some black wool and a little orange or yellow wool. You’ll also need a felting needle, a felting mat and a headband. For the sewing option below, use a fabric-covered band, a sewing needle and thread.
